@@ -1,0 +1,83 @@
+{
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "backdrop_url": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "genre": {
+      "type": "string"
+    },
+    "rating": {
+      "type": "string"
+    },
+    "duration": {
+      "type": "string"
+    },
+    "release_date": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "now_showing",
+        "coming_soon"
+      ]
+    },
+    "interested_count": {
+      "type": "number"
+    },
+    "star_rating": {
+      "type": "number"
+    },
+    "advance_booking": {
+      "type": "boolean"
+    },
+    "description": {
+      "type": "string"
+    },
+    "director": {
+      "type": "string"
+    },
+    "cast": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "trailer_url": {
+      "type": "string"
+    }
+  },
+  "required": [],
+  "name": "Movie",
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": null,
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
